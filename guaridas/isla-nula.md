@@ -15,7 +15,7 @@ Mystique se encarga de mantener la ficción: la isla aparece en registros oficia
 
 ## Coordenadas
 
-- Latitud: 14.302° S
+- Latitud: 15.200° S
 - Longitud: 141.887° W
 
 ## Instalaciones
