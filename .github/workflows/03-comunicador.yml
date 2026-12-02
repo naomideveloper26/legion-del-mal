@@ -52,7 +52,7 @@ jobs:
           echo ""
           echo "Fecha: $(date -u +%d/%m/%Y - %H:%M UTC* )"
           echo "_________ Mensaje _________"
-          cowsay -f eyes "${{ inputs.mensaje }}"  
+          cowsay -f lightbulb "${{ inputs.mensaje }}"  
           echo ""
           echo "_____ ${{ inputs.villano}}"
           echo " ... "
