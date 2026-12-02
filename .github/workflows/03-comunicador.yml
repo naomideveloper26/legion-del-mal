@@ -39,13 +39,20 @@ jobs:
 
     steps:
       
+      - name: Instalar el transmisor de la Legion
+        run: sudo apt-get install -y cowsay
+     
       - name: Imprimir inputs
         run: |
-          echo "Inputs:"
+          echo "================================"
+          echo "   Transmision interceptada"
+          echo "================================"
           echo ""
-          echo "Villano: ${{ inputs.villano }}"
-          echo "Nivel: ${{ inputs.prioridad }}"
-          echo "Prioridad: ${{ inputs.mensaje }}"
-
-
-      
+          echo "De: ${{ inputs.villano }}"
+          echo ""
+          echo "Fecha: $(date -u +%d/%m/%Y - %H:%M UTC* )"
+          echo "_________ Mensaje _________"
+          cowsay -f eyes "${{ inputs.mensaje }}"  
+          echo ""
+          echo "_____ ${{ inputs.villano}}"
+          echo " ... "
