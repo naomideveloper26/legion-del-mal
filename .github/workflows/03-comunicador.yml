@@ -22,6 +22,17 @@ on:
         required: true
         default: 'La mision fue un exito'
 
+      cow_character:
+        description: 'Personaje'
+        required: true
+        type: choice
+        options:
+          - eyes
+          - ghostbusters
+          - dragon
+          - fox
+          - king
+
       prioridad:
         description: 'Nivel de prioridad'
         required: true
