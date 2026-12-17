@@ -1,9 +1,6 @@
-# This is a basic workflow to help you get started with Actions
-
 name: Comunicador de la Legion
 
 on:
- 
   workflow_dispatch:
     inputs:
       villano:
@@ -31,7 +28,7 @@ on:
           - ghostbusters
           - dragon
           - fox
-          - king
+          - skeleton
 
       prioridad:
         description: 'Nivel de prioridad'
@@ -41,29 +38,34 @@ on:
           - 🟢 Normal
           - 🟡 Alta
           - 🔴 Crítica
-          
-       
 
 jobs:
- trasmitir-mensaje:
+  trasmitir-mensaje:
     runs-on: ubuntu-latest
 
     steps:
-      
       - name: Instalar el transmisor de la Legion
-        run: sudo apt-get install -y cowsay
-     
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cowsay
+
       - name: Imprimir inputs
+        env:
+          VILLANO: ${{ inputs.villano }}
+          MENSAJE: ${{ inputs.mensaje }}
+          PERSONAJE: ${{ inputs.cow_character }}
+          PRIORIDAD: ${{ inputs.prioridad }}
         run: |
           echo "================================"
           echo "   Transmision interceptada"
           echo "================================"
           echo ""
-          echo "De: ${{ inputs.villano }}"
+          echo "De: $VILLANO"
+          echo "Prioridad: $PRIORIDAD"
           echo ""
-          echo "Fecha: $(date -u +%d/%m/%Y - %H:%M UTC* )"
+          echo "Fecha: $(date -u '+%d/%m/%Y - %H:%M UTC')"
           echo "_________ Mensaje _________"
-          cowsay -f lightbulb "${{ inputs.mensaje }}"  
+          cowsay -f "$PERSONAJE" "$MENSAJE"
           echo ""
-          echo "_____ ${{ inputs.villano}}"
+          echo "_____ $VILLANO"
           echo " ... "
