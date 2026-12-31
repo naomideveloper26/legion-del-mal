@@ -10,8 +10,19 @@
 
 Aliados y amigos cercanos
 
-• Sif: Guerrera asgardiana y una de sus amigas y parejas más cercanas.
-• Heimdall: El guardián de Asgard y del Bifrost.
-• Balder: Dios de la luz y gran amigo.
-• Los Tres Guerreros: Fandral, Hogun y Volstagg.
-• Jane Foster: Astrofísica/aliada en la Tierra (y quien también ha portado el manto de Thor en los cómics y el cine).
+- Sif: Guerrera asgardiana y una de sus amigas y parejas más cercanas.
+- Heimdall: El guardián de Asgard y del Bifrost.
+- Balder: Dios de la luz y gran amigo.
+- Los Tres Guerreros: Fandral, Hogun y Volstagg.
+- Jane Foster: Astrofísica/aliada en la Tierra (y quien también ha portado el manto de Thor en los cómics y el cine).
+
+## Principales habilidades de Thor
+
+1. Control del trueno y los rayos: puede invocar, manipular y lanzar rayos eléctricos de enorme potencia.
+2. Superfuerza: posee una fuerza extraordinaria, capaz de enfrentarse a seres cósmicos.
+3. Supervelocidad: puede moverse y reaccionar a velocidades sobrehumanas.
+4. Resistencia sobrehumana: soporta golpes, explosiones y ataques que destruirían a un humano.
+5. Regeneración: puede recuperarse de heridas mucho más rápido que una persona normal.
+6. Vuelo: puede volar utilizando Mjolnir o Stormbreaker.
+7. Control del clima: puede crear tormentas, lluvias, vientos y huracanes.
+
