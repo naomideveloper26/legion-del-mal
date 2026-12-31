@@ -26,3 +26,28 @@ Aliados y amigos cercanos
 6. Vuelo: puede volar utilizando Mjolnir o Stormbreaker.
 7. Control del clima: puede crear tormentas, lluvias, vientos y huracanes.
 
+## ⚡ Debilidades de Thor
+
+### 1. Vulnerabilidades físicas
+- Aunque posee una resistencia sobrehumana, puede recibir daño de seres con poderes equivalentes o superiores.
+- Puede sufrir heridas graves ante ataques de energía extremadamente poderosos.
+
+### 2. Vulnerabilidades mágicas
+- Puede ser afectado por hechizos y poderes mágicos.
+- Algunos enemigos pueden neutralizar o manipular sus habilidades mediante magia.
+
+### 3. Dependencia emocional
+- Sus emociones pueden afectar sus decisiones durante el combate.
+- El dolor, la ira y la pérdida pueden hacerlo actuar impulsivamente.
+
+### 4. Orgullo y arrogancia
+- Su confianza excesiva puede llevarlo a subestimar a sus enemigos.
+- Puede cometer errores por actuar sin pensar.
+
+### 5. Vulnerabilidad psicológica
+- Puede ser afectado por la culpa, el miedo y los traumas.
+- La pérdida de sus seres queridos puede afectar su estabilidad emocional.
+
+### 6. Agotamiento
+- El uso prolongado de sus poderes puede consumir su energía.
+- Los combates extremadamente intensos pueden debilitarlo.
